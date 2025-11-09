@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PopShop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chewy&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="./productpage.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div
+        class="container-fluid d-flex justify-content-between align-items-center py-2 px-4"
+      >
+        <div class="d-flex align-items-center">
+          <a
+            class="text-center logo-name text-decoration-none text-dark fw-bold"
+            href="./frontpage.html"
+          >
+            <i class="bi bi-tropical-storm"></i> PopShop
+          </a>
+        </div>
+
+        <div class="d-flex align-items-center gap-4">
+          <ul class="d-flex align-items-center gap-3 list-unstyled mb-0">
+            
+              <a href="#" class="text-decoration-none text-dark">Collections</a>
+            </li>
+            <li>
+              <a href="#" class="text-decoration-none text-dark">About</a>
+            </li>
+            <li>
+              <a href="./admin.html" class="text-decoration-none text-dark"
+                >Admin</a
+              >
+            </li>
+          </ul>
+
+          <form class="d-flex align-items-center" role="search">
+            <input
+              type="text"
+              class="form-control input-navbar me-2"
+              placeholder="Search..."
+              aria-label="Search"
+            />
+            <button type="submit" class="btn button-navbar">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <main>
+      <div class="card d-flex flex-column align-items-start">
+        <img class="img-details card-img-top" />
+
+        <div class="product-details card-body w-100">
+          <div class="w-100">
+            <h5 class="details-title card-title"></h5>
+            <div class="d-flex justify-content-between">
+              <div class="w-100">
+                <p class="brand-paragraph">Brand:</p>
+                <p class="price-paragraph">Price:</p>
+              </div>
+              <div>
+                <p class="details-brand card-text"></p>
+                <p class="details-price card-text"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./productpage.js"></script>
+  </body>
+</html>

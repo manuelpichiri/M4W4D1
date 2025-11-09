@@ -1,0 +1,153 @@
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.navbar {
+  background: #fffefe;
+  background: linear-gradient(
+    45deg,
+    rgba(255, 254, 254, 1) 17%,
+    rgba(255, 245, 238, 1) 86%
+  );
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #fff8f4;
+  background: linear-gradient(
+    45deg,
+    rgba(255, 248, 244, 1) 17%,
+    rgba(244, 252, 242, 1) 86%
+  );
+}
+
+.side-bar {
+  background-color: #fffefe;
+  border-radius: 10px;
+}
+
+.input-price {
+  border-radius: 4px;
+  border-color: #c3c3c3;
+  border-style: solid;
+  border-width: 1px;
+}
+
+.price-button {
+  margin: 10px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  background: #ff736b;
+  background: linear-gradient(
+    45deg,
+    rgba(255, 115, 107, 1) 17%,
+    rgba(255, 208, 102, 1) 86%
+  );
+}
+
+.hero {
+  margin-left: 10px;
+  background: #e7fffa;
+  background: linear-gradient(
+    45deg,
+    rgba(231, 255, 250, 1) 17%,
+    rgba(255, 243, 232, 1) 86%
+  );
+  border-radius: 10px;
+}
+
+.button-hero {
+  background-color: #3cdfb4;
+  color: white;
+  border-radius: 20px;
+  border: none;
+  padding: 5px;
+}
+
+.shop-now {
+  margin: 5px;
+  padding: 2px;
+}
+
+.logo {
+  margin: 3px;
+  background: #ff856c;
+  background: linear-gradient(
+    45deg,
+    rgba(255, 133, 108, 1) 17%,
+    rgba(255, 198, 152, 1) 86%
+  );
+  border-radius: 50%;
+  padding: 10px;
+}
+
+.div-input-navbar {
+  background-color: white;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.input-navbar,
+.button-navbar {
+  border: none;
+  background-color: white;
+}
+
+.button-navbar,
+.logo-name {
+  font-weight: bold;
+}
+
+.button-navbar:hover {
+  background-color: rgb(41, 41, 41);
+  color: white;
+}
+
+.title-product {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.card-base {
+  background-color: white;
+  border-radius: 10px;
+}
+.detail-product {
+  font-weight: 500;
+}
+
+.image-card-div {
+  width: 200px;
+  height: 200px;
+}
+.image-card {
+  padding: 4px;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  border-radius: 12px;
+}
+
+.text-card-div {
+  color: rgb(0, 0, 0);
+  margin: 0.5rem;
+  padding: 4px;
+}
+
+.card-img-background {
+  border-radius: 20px 20px 00px 0px !important;
+  background: #760efb;
+  background: linear-gradient(
+    45deg,
+    rgba(118, 14, 251, 1) 17%,
+    rgba(254, 49, 166, 1) 86%
+  );
+}
+
+.cart-button {
+  background-color: #ff736b;
+}
