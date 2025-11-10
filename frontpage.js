@@ -86,8 +86,7 @@ const createCardProduct = (product) => {
   cardContainer.appendChild(cardBase);
 };
 
-buttonImputNavbar.addEventListener("click", async (event) => {
-  event.preventDefault();
+window.addEventListener("load", async (event) => {
   clearProduct();
   const products = await getParams();
   products.forEach((product) => {

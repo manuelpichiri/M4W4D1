@@ -164,8 +164,7 @@ const tableClear = () => {
   table.innerHTML = "";
 };
 
-form.addEventListener("submit", async (event) => {
-  event.preventDefault();
+window.addEventListener("load", async (event) => {
   tableClear();
   const response = await getParams();
   response.forEach((data) => {
